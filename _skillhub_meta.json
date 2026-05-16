@@ -1,0 +1,11 @@
+{
+  "name": "thinking-framework-matcher",
+  "description": "思维框架匹配器：自动匹配最适合的思维框架来分析和解决问题。110+框架，支持中英双语。",
+  "version": "2.0.0",
+  "author": "sandrodro-max",
+  "repository": "https://github.com/sandrodro-max/thinking-framework-matcher",
+  "tags": ["thinking", "framework", "problem-solving", "decision-making", "mental-models", "chinese"],
+  "categories": ["productivity", "thinking", "education"],
+  "difficulty": "beginner",
+  "language": "bilingual"
+}

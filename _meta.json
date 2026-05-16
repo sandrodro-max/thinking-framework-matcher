@@ -1,0 +1,16 @@
+{
+  "name": "thinking-framework-matcher",
+  "description": "思维框架匹配器：当提出问题时，自动匹配最适合的思维框架（最多5个）来综合分析和解决问题。覆盖SMART、SWOT、第一性原理、PREP、金字塔原理、SCQA、六顶思考帽等110+主流框架。",
+  "version": "2.0.0",
+  "author": "sandrodro-max",
+  "agent_created": true,
+  "tags": ["thinking", "framework", "problem-solving", "decision-making", "mental-models", "chinese"],
+  "trigger_keywords": [
+    "分析问题", "解决问题", "思维框架", "怎么分析", "怎么解决",
+    "帮我分析", "给我一个框架", "用什么框架", "决策", "思考",
+    "挑战我的想法", "我漏了什么", "反过来想", "二阶效应",
+    "analyze", "problem", "framework", "thinking", "decision",
+    "challenge my thinking", "what am I missing", "stress-test"
+  ],
+  "repository": "https://github.com/sandrodro-max/thinking-framework-matcher"
+}
